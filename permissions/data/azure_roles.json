@@ -294,7 +294,10 @@
             "Microsoft.Network/networkInterfaces/write",
             "Microsoft.Network/networkManagers/ipamPools/associateResourcesToPool/action",
             "Microsoft.Network/networkSecurityGroups/join/action",
+            "Microsoft.Network/routeTables/delete",
             "Microsoft.Network/routeTables/join/action",
+            "Microsoft.Network/routeTables/read",
+            "Microsoft.Network/routeTables/write",
             "Microsoft.Network/serviceEndpointPolicies/join/action",
             "Microsoft.Network/virtualNetworks/peer/action",
             "Microsoft.Network/virtualNetworks/read",
@@ -8780,6 +8783,10 @@
         ],
         "group": "BuiltInRole"
     },
+    "EBM Calc Data User": {
+        "permissions": [],
+        "group": "BuiltInRole"
+    },
     "Edge Management Copilot User": {
         "permissions": [
             "Microsoft.EdgeManagement/locations/chat/action",
@@ -13300,6 +13307,8 @@
             "Microsoft.DataMigration/sqlMigrationServices/regenerateAuthKeys/action",
             "Microsoft.DataMigration/sqlMigrationServices/validateIR/action",
             "Microsoft.DataMigration/sqlMigrationServices/write",
+            "Microsoft.Sql/servers/administrators/read",
+            "Microsoft.Sql/servers/administrators/write",
             "Microsoft.Sql/servers/databases/delete",
             "Microsoft.Sql/servers/databases/read",
             "Microsoft.Sql/servers/databases/write",
@@ -13330,6 +13339,8 @@
             "Microsoft.DataMigration/sqlMigrationServices/regenerateAuthKeys/action",
             "Microsoft.DataMigration/sqlMigrationServices/validateIR/action",
             "Microsoft.DataMigration/sqlMigrationServices/write",
+            "Microsoft.Sql/managedInstances/administrators/read",
+            "Microsoft.Sql/managedInstances/administrators/write",
             "Microsoft.Sql/managedInstances/databases/delete",
             "Microsoft.Sql/managedInstances/databases/read",
             "Microsoft.Sql/managedInstances/databases/write",

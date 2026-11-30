@@ -1687,7 +1687,7 @@
     },
     "Microsoft.Authorization/roleAssignments/delete": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Access Review Operator Service Role": 3,
         "Azure Local Migrate Execute Expert": 41,
         "Azure Local Migrate Owner": 64,
@@ -1714,7 +1714,7 @@
         "A365 Gateway Policy Operator": 9,
         "AI Gateway Contributor": 6,
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Access Review Operator Service Role": 3,
         "Azure Business Continuity DUPI Reader": 3,
         "Azure Business Continuity UPI Reader": 3,
@@ -3466,7 +3466,7 @@
         "Azure Arc VMware Private Clouds Onboarding": 44
     },
     "Microsoft.BareMetal/peeringSettings/read": {
-        "AVS on Fleet VIS Role": 21
+        "AVS on Fleet VIS Role": 24
     },
     "Microsoft.Batch/*": {
         "Azure Batch Account Contributor": 5
@@ -6371,103 +6371,103 @@
         "Data Lake Analytics Developer": 8
     },
     "Microsoft.DataMigration/databaseMigrations/cancel/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/databaseMigrations/cutover/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/databaseMigrations/delete": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/databaseMigrations/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/databaseMigrations/write": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/locations/operationResults/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/locations/operationStatuses/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/locations/sqlMigrationServiceOperationResults/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/operations/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/register/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/MonitoringData/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/delete": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/deleteNode/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/listAuthKeys/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/listMigrations/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/listMonitoringData/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/read": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/regenerateAuthKeys/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/validateIR/action": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataMigration/sqlMigrationServices/write": {
-        "SqlDb Migration Role": 25,
-        "SqlMI Migration Role": 31,
+        "SqlDb Migration Role": 27,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27
     },
     "Microsoft.DataProtection/*/action": {
@@ -11384,7 +11384,7 @@
         "Defender Servers P2": 19
     },
     "Microsoft.Network/ddosProtectionPlans/join/action": {
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Domain Services Contributor": 69
     },
     "Microsoft.Network/ddosProtectionPlans/read": {
@@ -11615,7 +11615,7 @@
         "Windows 365 Network Interface Contributor": 15
     },
     "Microsoft.Network/natGateways/join/action": {
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Azure Red Hat OpenShift Cloud Controller Manager": 30,
         "Azure Red Hat OpenShift File Storage Operator": 30,
         "Azure Red Hat OpenShift First Party Network": 11,
@@ -11632,7 +11632,7 @@
         "AVS Orchestrator Role": 56
     },
     "Microsoft.Network/networkIntentPolicies/join/action": {
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Azure Red Hat OpenShift Cloud Controller Manager": 30,
         "Azure Red Hat OpenShift File Storage Operator": 30,
         "Azure Red Hat OpenShift First Party Network": 11,
@@ -11700,7 +11700,7 @@
     },
     "Microsoft.Network/networkInterfaces/read": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Avere Operator": 11,
         "Azure Center for SAP solutions administrator": 57,
         "Azure Center for SAP solutions reader": 43,
@@ -11726,7 +11726,7 @@
     },
     "Microsoft.Network/networkInterfaces/write": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Avere Operator": 11,
         "Azure Center for SAP solutions service role": 55,
         "Azure Migrate Execute Expert": 48,
@@ -11751,7 +11751,7 @@
         "IPAM Pool User": 3
     },
     "Microsoft.Network/networkManagers/ipamPools/associateResourcesToPool/action": {
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Azure Red Hat OpenShift Cloud Controller Manager": 30,
         "Azure Red Hat OpenShift File Storage Operator": 30,
         "Azure Red Hat OpenShift Service Operator": 10
@@ -11770,7 +11770,7 @@
     },
     "Microsoft.Network/networkSecurityGroups/join/action": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Avere Contributor": 20,
         "Avere Operator": 11,
         "Azure Center for SAP solutions administrator": 57,
@@ -12019,11 +12019,12 @@
     },
     "Microsoft.Network/routeTables/delete": {
         "AVS Orchestrator Role": 56,
+        "AVS on Fleet VIS Role": 24,
         "Domain Services Contributor": 69
     },
     "Microsoft.Network/routeTables/join/action": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Azure Center for SAP solutions administrator": 57,
         "Azure Container Storage Operator": 12,
         "Azure Red Hat OpenShift Cloud Controller Manager": 30,
@@ -12036,6 +12037,7 @@
     },
     "Microsoft.Network/routeTables/read": {
         "AVS Orchestrator Role": 56,
+        "AVS on Fleet VIS Role": 24,
         "Azure Red Hat OpenShift First Party Network": 11,
         "Azure Red Hat OpenShift Hosted Control Planes Service Managed Identity": 18,
         "Azure Red Hat OpenShift Machine API Operator": 35,
@@ -12058,10 +12060,11 @@
     },
     "Microsoft.Network/routeTables/write": {
         "AVS Orchestrator Role": 56,
+        "AVS on Fleet VIS Role": 24,
         "Domain Services Contributor": 69
     },
     "Microsoft.Network/serviceEndpointPolicies/join/action": {
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Azure Red Hat OpenShift Cloud Controller Manager": 30,
         "Azure Red Hat OpenShift File Storage Operator": 30,
         "Azure Red Hat OpenShift First Party Network": 11,
@@ -12143,7 +12146,7 @@
     },
     "Microsoft.Network/virtualNetworks/peer/action": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Domain Services Contributor": 69
     },
     "Microsoft.Network/virtualNetworks/providers/Microsoft.Insights/diagnosticSettings/read": {
@@ -12158,7 +12161,7 @@
     },
     "Microsoft.Network/virtualNetworks/read": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Avere Contributor": 20,
         "Avere Operator": 11,
         "Azure Center for SAP solutions administrator": 57,
@@ -12214,7 +12217,7 @@
     },
     "Microsoft.Network/virtualNetworks/subnets/join/action": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Avere Contributor": 20,
         "Avere Operator": 11,
         "Azure Center for SAP solutions service role": 55,
@@ -12259,7 +12262,7 @@
     },
     "Microsoft.Network/virtualNetworks/subnets/read": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Avere Contributor": 20,
         "Avere Operator": 11,
         "Azure Center for SAP solutions administrator": 57,
@@ -12314,7 +12317,7 @@
     },
     "Microsoft.Network/virtualNetworks/subnets/write": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Azure Center for SAP solutions administrator": 57,
         "Azure Container Storage Operator": 12,
         "Azure Local Migrate Owner": 64,
@@ -12348,18 +12351,18 @@
     },
     "Microsoft.Network/virtualNetworks/virtualNetworkPeerings/read": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Domain Services Contributor": 69,
         "Domain Services Reader": 28
     },
     "Microsoft.Network/virtualNetworks/virtualNetworkPeerings/write": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Domain Services Contributor": 69
     },
     "Microsoft.Network/virtualNetworks/write": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Azure Batch Service Orchestration Role": 34,
         "Azure Container Storage Operator": 12,
         "Domain Services Contributor": 69
@@ -15040,7 +15043,7 @@
     },
     "Microsoft.Resources/subscriptions/resourcegroups/read": {
         "AVS Orchestrator Role": 56,
-        "AVS on Fleet VIS Role": 21,
+        "AVS on Fleet VIS Role": 24,
         "Windows 365 Network Interface Contributor": 15
     },
     "Microsoft.Resources/subscriptions/resources/read": {
@@ -15745,7 +15748,11 @@
         "SQL Managed Instance Contributor": 15
     },
     "Microsoft.Sql/managedInstances/administrators/read": {
-        "SQL Security Manager": 65
+        "SQL Security Manager": 65,
+        "SqlMI Migration Role": 33
+    },
+    "Microsoft.Sql/managedInstances/administrators/write": {
+        "SqlMI Migration Role": 33
     },
     "Microsoft.Sql/managedInstances/advancedThreatProtectionSettings/read": {
         "Defender Azure SQL Databases": 23,
@@ -15768,10 +15775,10 @@
         "SQL Security Manager": 65
     },
     "Microsoft.Sql/managedInstances/databases/delete": {
-        "SqlMI Migration Role": 31
+        "SqlMI Migration Role": 33
     },
     "Microsoft.Sql/managedInstances/databases/read": {
-        "SqlMI Migration Role": 31
+        "SqlMI Migration Role": 33
     },
     "Microsoft.Sql/managedInstances/databases/recommendedSensitivityLabels/*": {
         "SQL Security Manager": 65
@@ -15792,17 +15799,17 @@
         "SQL Security Manager": 65
     },
     "Microsoft.Sql/managedInstances/databases/write": {
-        "SqlMI Migration Role": 31
+        "SqlMI Migration Role": 33
     },
     "Microsoft.Sql/managedInstances/metrics/read": {
-        "SqlMI Migration Role": 31
+        "SqlMI Migration Role": 33
     },
     "Microsoft.Sql/managedInstances/read": {
         "Azure Resilience Management Drills Target Resource Administrator": 17,
         "Azure Resilience Management Drills Target Resource Contributor": 15,
         "Defender Azure SQL Databases": 23,
         "SQL Security Manager": 65,
-        "SqlMI Migration Role": 31
+        "SqlMI Migration Role": 33
     },
     "Microsoft.Sql/managedInstances/securityAlertPolicies/*": {
         "SQL Security Manager": 65
@@ -15832,13 +15839,17 @@
         "Defender Azure SQL Databases": 23
     },
     "Microsoft.Sql/managedInstances/write": {
-        "SqlMI Migration Role": 31
+        "SqlMI Migration Role": 33
     },
     "Microsoft.Sql/servers/*": {
         "SQL Server Contributor": 10
     },
     "Microsoft.Sql/servers/administrators/read": {
-        "SQL Security Manager": 65
+        "SQL Security Manager": 65,
+        "SqlDb Migration Role": 27
+    },
+    "Microsoft.Sql/servers/administrators/write": {
+        "SqlDb Migration Role": 27
     },
     "Microsoft.Sql/servers/advancedThreatProtectionSettings/read": {
         "Defender Azure SQL Databases": 23,
@@ -15876,7 +15887,7 @@
         "SQL Security Manager": 65
     },
     "Microsoft.Sql/servers/databases/delete": {
-        "SqlDb Migration Role": 25
+        "SqlDb Migration Role": 27
     },
     "Microsoft.Sql/servers/databases/extendedAuditingSettings/read": {
         "SQL Security Manager": 65
@@ -15886,7 +15897,7 @@
     },
     "Microsoft.Sql/servers/databases/read": {
         "SQL Security Manager": 65,
-        "SqlDb Migration Role": 25
+        "SqlDb Migration Role": 27
     },
     "Microsoft.Sql/servers/databases/recommendedSensitivityLabels/*": {
         "SQL Security Manager": 65
@@ -15928,7 +15939,7 @@
         "SQL Security Manager": 65
     },
     "Microsoft.Sql/servers/databases/write": {
-        "SqlDb Migration Role": 25
+        "SqlDb Migration Role": 27
     },
     "Microsoft.Sql/servers/devOpsAuditingSettings/*": {
         "SQL Security Manager": 65
@@ -15959,7 +15970,7 @@
         "Defender Azure SQL Databases": 23,
         "SQL DB Contributor": 11,
         "SQL Security Manager": 65,
-        "SqlDb Migration Role": 25
+        "SqlDb Migration Role": 27
     },
     "Microsoft.Sql/servers/securityAlertPolicies/*": {
         "SQL Security Manager": 65
@@ -15989,7 +16000,7 @@
         "Defender Azure SQL Databases": 23
     },
     "Microsoft.Sql/servers/write": {
-        "SqlDb Migration Role": 25
+        "SqlDb Migration Role": 27
     },
     "Microsoft.SqlVirtualMachine/*": {
         "Virtual Machine Contributor": 45
@@ -16082,7 +16093,7 @@
         "Defender Storage Malware Data Scanner": 2,
         "Defender Storage Malware Operator": 14,
         "Defender for Storage Data Scanner": 3,
-        "SqlMI Migration Role": 31,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27,
         "Storage Account Backup Contributor": 18,
         "Storage Actions Blob Data Operator": 6,
@@ -16120,7 +16131,7 @@
         "Defender Storage Automated Malware Remediation": 2,
         "Defender for Storage Data Scanner": 3,
         "Defender for Storage Scanner Operator": 23,
-        "SqlMI Migration Role": 31,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27,
         "Storage Account Backup Contributor": 18,
         "Storage Actions Task Assignment Contributor": 13,
@@ -16131,7 +16142,7 @@
         "App Compliance Automation Administrator": 28,
         "Defender Storage Automated Malware Remediation": 2,
         "Defender for Storage Scanner Operator": 23,
-        "SqlMI Migration Role": 31,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27,
         "Storage Account Backup Contributor": 18
     },
@@ -16229,7 +16240,7 @@
     },
     "Microsoft.Storage/storageAccounts/listkeys/action": {
         "Logic App Contributor": 21,
-        "SqlMI Migration Role": 31,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27,
         "Storage Account Key Operator Service Role": 2
     },
@@ -16289,7 +16300,7 @@
         "Reader and Data Access": 3,
         "Site Recovery Contributor": 29,
         "Site Recovery Operator": 59,
-        "SqlMI Migration Role": 31,
+        "SqlMI Migration Role": 33,
         "SqlVM Migration Role": 27,
         "Storage Account Backup Contributor": 18,
         "Storage Actions Task Assignment Contributor": 13,
